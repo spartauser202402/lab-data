@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "field": "MULTIMODAL",
+    "name": "Multimodal AI Lab.",
+    "professor": "조선영",
+    "university": "숙명여자대학교",
+    "department": "CS",
+    "keywords": "멀티모달, 머신러닝, CV",
+    "summary": "???",
+    "paper1_title": "Multimodal emotion recognition in the wild",
+    "paper1_summary": "실제 환경에서 손상된 멀티모달 데이터로 감정 인식",
+    "img_src": "???",
+    "link": "https://sites.google.com/view/sm-mmai/news?authuser=0"
+  }
+]
