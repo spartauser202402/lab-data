@@ -7,10 +7,10 @@
     "university": "숙명여자대학교",
     "department": "CS",
     "keywords": "멀티모달, 머신러닝, CV",
-    "summary": "???",
+    "summary": "얼굴 표정·음성·언어 등 다양한 데이터를 결합하는 멀티모달 AI를 연구하며, 감정 인식과 얼굴 인식, 한국어 립리딩 및 불완전한 데이터에서도 안정적으로 작동하는 AI 모델을 개발",
     "paper1_title": "Multimodal emotion recognition in the wild",
     "paper1_summary": "실제 환경에서 손상된 멀티모달 데이터로 감정 인식",
-    "img_src": "???",
+    "img_src": "https://raw.githubusercontent.com/spartauser202402/lab-data/main/cho_pic.png",
     "link": "https://sites.google.com/view/sm-mmai/news?authuser=0"
   }
 ]
