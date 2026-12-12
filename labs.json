@@ -9,8 +9,54 @@
     "keywords": "멀티모달, 머신러닝, CV",
     "summary": "얼굴 표정·음성·언어 등 다양한 데이터를 결합하는 멀티모달 AI를 연구하며, 감정 인식과 얼굴 인식, 한국어 립리딩 및 불완전한 데이터에서도 안정적으로 작동하는 AI 모델을 개발",
     "paper1_title": "Multimodal emotion recognition in the wild",
-    "paper1_summary": "실제 환경에서 손상된 멀티모달 데이터로 감정 인식",
+    "paper1_summary": "실제 환경에서 손상된 멀티모달 데이터로 감정 인식하는 연",
     "img_src": "https://raw.githubusercontent.com/spartauser202402/lab-data/main/cho_pic.png",
     "link": "https://sites.google.com/view/sm-mmai/news?authuser=0"
+  },
+  
+  {
+    "id":2,
+    "field": "LLM",
+    "name": "AI Inference Lab.",
+    "professor": "최윤혁",
+    "university": "숙명여자대학교",
+    "department": "AI",
+    "keywords": "데이터마이닝, LLM, GNN, 추천 시스템",
+    "summary": "대규모 언어 모델(LLM), 그래프 신경망(GNN), 추천 시스템을 중심으로 AI의 추론 능력과 일반화 성능을 연구하며, 텍스트 기반 지식 활용, 그래프 정보 전달 최적화 및 개인화 추천 성능 향상 기술을 개발",
+    "paper1_title": "Generalization of Knowledge Transfer With User Reviews for Cross-Domain Recommendation",
+    "paper1_summary": "사용자 리뷰 텍스트를 활용해 서로 다른 도메인 간 지식을 효과적으로 전이하고, 데이터가 부족한 환경에서도 추천 시스템의 일반화 성능을 향상하는 연구",
+    "img_src": "https://raw.githubusercontent.com/spartauser202402/lab-data/main/choi_pic.png",
+    "link":"https://choiyoonhyuk.github.io/"
+  },
+  
+  {
+    "id":3,
+    "field": "NLP",
+    "name": "SMU-NLP Lab.",
+    "professor": "문현석",
+    "university": "숙명여자대학교",
+    "department": "AI",
+    "keywords": "자연어처리, LLM, RAG, AI Agent, 정보검색, 다국어 처리",
+    "summary": "대규모 언어 모델(LLM)을 중심으로 자연어 이해 및 생성, 정보 검색과 RAG, AI Agent 기술을 연구하며, 고품질 데이터 구축과 언어 모델 평가 및 벤치마크 개발, 다국어 환경에서의 언어 처리와 기계 번역 기술을 연구",
+    "paper1_title": "Doubts on the reliability of parallel corpus filtering",
+    "paper1_summary": "기계번역에 활용되는 병렬 말뭉치 필터링 기법의 신뢰성을 분석하고, 데이터 필터링 과정이 학습 데이터의 품질과 모델 성능에 미치는 영향을 연구",
+    "img_src": "https://raw.githubusercontent.com/spartauser202402/lab-data/main/moon_pic.png",
+    "link":"https://nlp.sookmyung.ac.kr/"
+  },
+  
+  {
+    "id":4,
+    "field": "CV",
+    "name": "AI Vision Lab.",
+    "professor": "홍기범",
+    "university": "숙명여자대학교",
+    "department": "CS",
+    "keywords": "컴퓨터 비전, 생성형 AI, Diffusion Model, Image & Video Generation, Domain Generalization, Style Transfer",
+    "summary": "컴퓨터 비전과 생성형 AI를 중심으로 이미지 및 비디오 생성·편집 기술을 연구하며, 이미지의 의미 정보와 시각적 외형 정보를 분리하는 Semantic-Appearance Disentanglement, Diffusion Model 기반 생성 기술 및 다양한 환경에서도 안정적으로 작동하는 Domain Generalization을 연구",
+    "paper1_title": "Directional Textual Inversion for Personalized Text-to-Image Generation",
+    "paper1_summary": "텍스트 기반 이미지 생성 모델에서 사용자의 개인화된 개념을 효과적으로 반영하기 위해 임베딩의 방향 정보를 최적화하는 Directional Textual Inversion 기법을 제안하고, 복잡한 프롬프트에서도 생성 결과의 의미적 일치도를 향상하는 연구",
+    "img_src": "https://raw.githubusercontent.com/spartauser202402/lab-data/main/hong_pic.png",
+    "link":"https://sites.google.com/sookmyung.ac.kr/aiv-lab-smwu/home?authuser=0"
   }
+  
 ]
